@@ -1,0 +1,93 @@
+*{
+    margin: 0;
+    padding: 0;
+    
+}
+
+body { 
+    font-size: 14px;
+}
+
+
+@media (min-width: 768px) {
+    body { 
+        font-size: 16px;
+    }
+}
+
+
+@media (min-width: 1024px) {
+    body { 
+        font-size: 18px;
+    }
+}
+
+
+header{
+    width: 100%;
+    background-color: darkblue;
+    text-align: center;
+}
+nav{
+    padding: 11px;
+    background-color: blue;
+    font-weight: bold;
+}
+nav ul{
+    justify-content: center;
+    display: flex;
+    list-style: none;
+}
+nav ul li a{
+    text-decoration: none;
+    color: white;
+    padding: 10px;
+    border: 1px solid white;
+    border-radius: 5px;
+}
+aside figure img{
+    margin: 20px;
+    border: 2px solid blue;
+    border-radius: 8px;
+}
+aside{
+    text-align: center;
+    padding: 20px;
+    margin-top: 20px;
+    float: right;
+    width: 25%;
+    clear: none;
+    background-color: #ddd;
+    border: 2px solid darkblue;
+    border-radius: 10px;
+    margin-bottom: 10px;
+}
+main{
+    padding-right: 40px;
+    margin-top: 20px;
+    margin-left: 20px;
+    width: 60%;
+    clear: none;
+    position: relative;
+}
+article{
+    text-align: center;
+}
+article figure{
+    margin-top: 50px;
+    margin-bottom: 20px;
+}
+article figure img{
+    padding: 50px;
+    border: 4px dotted darkblue;
+}
+footer{
+    text-align: center;
+    color: white;
+    clear: both;
+    background-color: darkblue;
+    width: 100%;
+    bottom: 0;
+    padding-top: 40px;
+    padding-bottom: 20px;
+}
